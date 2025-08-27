@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ChannelApiTemp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0a98cd1706b5b9a0606a54c4a1552c41c49e2bb9")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3039d9f65b63b6958a2a9bbd1c4fd044f8280839")]
 [assembly: System.Reflection.AssemblyProductAttribute("ChannelApiTemp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ChannelApiTemp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
